@@ -5,6 +5,6 @@ Contents:
 
 1. [Preproduction](https://github.com/samanthag168/QuakeMap/wiki/1.-Pre-Production)
 2. [Blockout](https://github.com/samanthag168/QuakeMap/wiki/2.-Blockout)
-3. Playtesting 
+3. [Playtesting](https://github.com/samanthag168/QuakeMap/wiki/3.-Playtesting) 
 4. Texturing
 5. Lighting
