@@ -1,7 +1,7 @@
 Welcome to the QuakeMap wiki!
 
 
-Contents: 
+# Contents 
 
 1. [Preproduction](https://github.com/samanthag168/QuakeMap/wiki/1.-Pre-Production)
 2. [Blockout](https://github.com/samanthag168/QuakeMap/wiki/2.-Blockout)
