@@ -1,4 +1,4 @@
-Welcome to the QuakeMap wiki!
+Welcome to the QuakeMap wiki! This is my first multiplayer deathmatch map made in quake. The pages below provide a more in-depth explanation of my design process. 
 
 
 # Contents 
