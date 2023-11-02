@@ -8,3 +8,4 @@ Welcome to the QuakeMap wiki! This is my first multiplayer deathmatch map made i
 3. [Playtesting](https://github.com/samanthag168/QuakeMap/wiki/3.-Playtesting) 
 4. [Texturing](https://github.com/samanthag168/QuakeMap/wiki/4.-Texturing)
 5. [Lighting](https://github.com/samanthag168/QuakeMap/wiki/5.-Lighting)
+6. [Final Walkthrough](https://github.com/samanthag168/QuakeMap/wiki/6.-Final-Walkthrough)
