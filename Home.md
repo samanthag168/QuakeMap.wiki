@@ -1,4 +1,4 @@
-Welcome to the QuakeMap wiki! This is my first multiplayer deathmatch map made in quake. The pages below provide a more in-depth explanation of my design process. 
+Welcome to the QuakeMap wiki! This is my first multiplayer deathmatch map made in quake. The map is called "Dark Citadel", it's designed to resemble medieval castles. The pages below provide a more in-depth explanation of my design process. 
 
 
 # Contents 
